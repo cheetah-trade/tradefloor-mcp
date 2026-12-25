@@ -4,6 +4,9 @@ name: Owner decisions per day
 unit: 
 better: up
 target: 
+every: 1
+window: 1
+closes: 0
 ---
 2026-10-06 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
 2026-10-07 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
@@ -85,3 +88,4 @@ target:
 2026-12-22 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
 2026-12-23 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
 2026-12-24 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
+2026-12-25 0 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
