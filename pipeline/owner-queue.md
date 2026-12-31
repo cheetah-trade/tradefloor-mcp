@@ -1,4 +1,4 @@
-# Owner queue of tradefloor-mcp (counted 2026-12-30 06:00 from Task Floor's records; counts only)
+# Owner queue of tradefloor-mcp (counted 2026-12-31 06:00 from Task Floor's records; counts only)
 
 Everything that waits for the owner's decision. A signal only: nothing is held or delayed by it. Pull request waits to merge and the owner's nudges are in the Delivery report.
 
@@ -7,19 +7,19 @@ Everything that waits for the owner's decision. A signal only: nothing is held o
 | — | 0 | — | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 Oldest: —.
-Organisation and house (not tied to a project): 121 items (inbox questions 3, other inbox items 118); oldest 1431.9 h (Other Inbox items: Разбор журналов за неделю: находок 1).
-All projects: 906 items (inbox questions 181, knowledge proposals 242, open asks 4, proposed backlog items 88, draft artifacts 50, open pull requests 4, promotions 9, other inbox items 328); oldest 1927.0 h (Proposed backlog items: taskfloor.xyz/roadmap page and Pages Functions).
-With the knowledge curator, not the owner's yet: 686 lessons.
+Organisation and house (not tied to a project): 128 items (inbox questions 2, other inbox items 126); oldest 1455.9 h (Other Inbox items: Разбор журналов за неделю: находок 1).
+All projects: 935 items (inbox questions 195, knowledge proposals 242, open asks 4, proposed backlog items 88, draft artifacts 52, open pull requests 4, promotions 9, other inbox items 341); oldest 1951.0 h (Proposed backlog items: taskfloor.xyz/roadmap page and Pages Functions).
+With the knowledge curator, not the owner's yet: 43 lessons.
 Reversible questions answered on the owner's silence, last 7 days: 0; the owner changed 0 of them (not counted as the owner's decisions).
 
 ## Owner decisions per day
 
 | Date | Decisions | Inbox | asks | backlog | artifacts | pull requests |
 |---|---|---|---|---|---|---|
-| 2026-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-25 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-26 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-27 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-28 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-29 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-31 | 0 | 0 | 0 | 0 | 0 | 0 |
